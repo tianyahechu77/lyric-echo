@@ -1,0 +1,21 @@
+# LyricEcho · 听音歌词 —— 运行依赖
+# Python 3.10+（在 3.13 上实测）。仅支持 Windows 桌面。
+
+# 三路识曲引擎
+sherpa-onnx>=1.12        # 离线 ASR 推理（FireRedASR2-CTC）
+numpy>=1.24              # 音频/旋律数值计算
+requests>=2.28           # 歌词接口 & 模型下载
+pypinyin>=0.51           # 歌词路：汉字→拼音，按音匹配 ASR 文本
+zhconv>=1.4              # 简繁统一
+
+# 歌词来源（LRCLIB / 网易云 / 酷狗 / Megalobiz）
+syncedlyrics>=1.0
+
+# 指纹路（听歌识曲）
+shazamio>=0.9
+
+# 桌面端：悬浮窗 + 控制台
+PySide6>=6.6
+
+# 系统内录（WASAPI loopback），仅 Windows
+PyAudioWPatch>=0.2.12 ; sys_platform == "win32"

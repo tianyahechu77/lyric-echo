@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# 模型权重（约 740MB，用 tools/download_model.py 下载）
+models/
+
+# 运行时产物
+selfcheck/
+*.log
+诊断包_*.zip
+.pytest_cache/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
